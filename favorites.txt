@@ -1,4 +1,11 @@
+<<<<<<< HEAD
 Favorite Foods:
 Pizza
 Biryani
 Pasta
+=======
+Favorite Movies:
+Inception
+Interstellar
+The Dark Knight
+>>>>>>> movies
